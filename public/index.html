@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+</head>
+<body>
+    <h1 class="result">Weather Forecast</h1>
+    <div class="container">
+        <form action="/weather" method="post">
+            <label for="city"></label>
+            <input type="text" placeholder="Enter City name" id="city">
+            <button type="submit">Get Weather</button>
+        </form>
+
+        <div class="weatherdetail">
+                <div class="nametemp">
+                    <div class="name">Delhi</div>
+                    <div class="temp">32.54</div>
+                </div>
+                <div class="rawfact">
+                    <p>Feels Like: 39.54</p>
+                    <p><img src="https://cdn-icons-png.flaticon.com/256/4148/4148460.png" alt="" height="23px"> Humidity: 69%</p>
+                    <p>Wind Speed: 0.35</p>
+                    <p><img src="https://www.kindpng.com/picc/m/65-657457_wind-direction-arrow-png-transparent-png.png" alt="" height="23px">   Wind Direction: 16</p>
+                    <p>Weather Description: overcast clouds</p>
+                    <p>Weather Icon : <img src='https://openweathermap.org/img/wn/04d@2x.png' height="20px"></p>
+                    <p>Cloudiness Percentage: 100</p>
+                    <p>Latitude: 28.6517</p>
+                    <p>Longitude: 77.2219</p>
+                    <p>Visibility: 10000</p>
+                    <p>Timestamp: 15/08/2025, 21:38:04</p>
+                    <p><img src="https://media.istockphoto.com/id/1369151900/vector/sun-symbol-icon.jpg?s=612x612&w=0&k=20&c=gZpCjSejt-vAFIiNDx-8ixgVgNT8KX492LxyTxvoLf4=" alt="" height="23px">   Sunrise Time: 05:50:21</p>
+                    <p><img src="https://media.istockphoto.com/id/898271628/vector/sun-icon.jpg?s=612x612&w=0&k=20&c=wbT1LYJnGFma_kZDSYtZXGaWQzqvb94OEjp4EWnLlLE=" alt="" height="23px">  Sunset Time: 19:01:10</p>
+                    <p>Timezone Offset: 19800</p>
+                </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
